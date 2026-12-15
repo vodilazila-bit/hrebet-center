@@ -1,0 +1,47 @@
+name: Import site
+on:
+  push:
+    paths: ['.github/workflows/import.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: vodilazila-bit/Shiftua
+          ref: 55bfd37ef73b8d3ba44a147e2b17a084d2987f4a
+          sparse-checkout: concept-hrebet-center
+          path: original
+          persist-credentials: false
+      - name: Prepare standalone site once
+        run: |
+          test ! -e index.html
+          cp -R original/concept-hrebet-center/{index.html,assets} .
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          p = Path('index.html')
+          s = p.read_text()
+          s = re.sub(r'<!-- Google tag.*?</script>\s*<script>.*?</script>', '', s, count=1, flags=re.S)
+          s = s.replace('Концепт нового сайту реабілітаційно-оздоровчого комплексу від WEBWORK.', 'Адреса, напрями роботи та запис на консультацію в «Хребет Центрі».')
+          s = s.replace('Концепт нового сайту від WEBWORK, 2026. Не є офіційним сайтом закладу.', '© Хребет Центр, 2026')
+          s = s.replace('концепт нового сайту', 'мануальна терапія та реабілітація')
+          s = s.replace('content="WEBWORK"', 'content="Хребет Центр"')
+          s = s.replace('https://webwork.com.ua/concept-hrebet-center/', 'https://hrebet-center.com/')
+          s = s.replace('<meta name="robots" content="noindex, follow">', '<link rel="canonical" href="https://hrebet-center.com/">')
+          videos = re.findall(r'href="(https://hrebet-center.com/videogalereya/[^"]+)"', s)
+          assert len(videos)==3
+          for url, video in zip(videos,['gnwX0IpVBmw','anxJchRxACQ','XnfRfPR8ZFs']):
+              s = s.replace(url, 'https://www.youtube.com/watch?v='+video)
+          assert 'WEBWORK' not in s and 'AW-18409542106' not in s
+          assert '<!doctype html>' in s and '</html>' in s
+          p.write_text(s)
+          PY
+          touch .nojekyll
+          git add index.html assets .nojekyll
+          git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Publish standalone Hrebet Center site from Shiftua"
+          git push
