@@ -8,19 +8,23 @@ try{if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)document.d
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#ffffff">
-<title>Хребет Центр, Луцьк — мануальна терапія та реабілітація</title>
-<meta name="description" content="Мануальна терапія, кінезотерапія, масаж і гірудотерапія в Луцьку. Адреса, напрями роботи та запис на консультацію в «Хребет Центрі».">
+<title>Мануальна терапія, масаж і реабілітація в Луцьку | Хребет Центр</title>
+<meta name="description" content="Хребет Центр у Луцьку: мануальна терапія, масаж, кінезотерапія, ЛФК і гірудотерапія. Лікар Іван Сергійчук. Вул. Захисників України, 35. Запис: 068 214 49 28.">
 <link rel="canonical" href="https://hrebet-center.com/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="uk_UA">
 <meta property="og:site_name" content="Хребет Центр">
-<meta property="og:title" content="Хребет Центр, Луцьк — мануальна терапія та реабілітація">
-<meta property="og:description" content="Мануальна терапія, кінезотерапія, масаж і гірудотерапія в Луцьку. Адреса, напрями роботи та запис на консультацію в «Хребет Центрі».">
+<meta property="og:title" content="Мануальна терапія, масаж і реабілітація в Луцьку | Хребет Центр">
+<meta property="og:description" content="Хребет Центр у Луцьку: мануальна терапія, масаж, кінезотерапія, ЛФК і гірудотерапія. Лікар Іван Сергійчук. Вул. Захисників України, 35. Запис: 068 214 49 28.">
 <meta property="og:url" content="https://hrebet-center.com/">
 <meta property="og:image" content="https://hrebet-center.com/assets/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" type="image/webp" href="assets/img/hero-ig1-m.webp" media="(max-width:768px)" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" href="assets/img/hero-ig1.webp" media="(min-width:769px)" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/wix-madefor-text-cyrillic-wght-normal.woff2" crossorigin>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalBusiness", "@id": "https://hrebet-center.com/#center", "name": "Хребет Центр", "legalName": "Реабілітаційно-оздоровчий комплекс «Хребет Центр»", "url": "https://hrebet-center.com/", "image": "https://hrebet-center.com/assets/og.jpg", "telephone": "+380682144928", "address": {"@type": "PostalAddress", "streetAddress": "вул. Захисників України, 35", "addressLocality": "Луцьк", "addressRegion": "Волинська область", "addressCountry": "UA"}, "hasMap": "https://maps.app.goo.gl/ERnvrbqCnPSLP1tT8", "sameAs": ["https://www.instagram.com/khrebet_center_lutsk/", "https://www.facebook.com/ivan.sergijcuk.484736/"], "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Мануальна терапія"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Кінезотерапія"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Лікувальний масаж"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Вакуумно-роликовий масаж"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Гірудотерапія"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Фізична терапія і ЛФК"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Корекція постави і сколіозу"}}]}</script>
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <style>
@@ -245,9 +249,10 @@ p{margin:0}
 .myth-photo figcaption{padding:10px 14px 12px;font-size:13px;color:var(--muted)}
 .myth-intro{margin:0 0 16px;color:var(--muted)}
 .myths{min-width:0}
-.myth .m{display:flex;gap:6.4px;align-items:baseline;font:600 12.8px/1.35 var(--disp)}
+.myth{padding:16px 0}
+.myth .m{display:flex;gap:8px;align-items:baseline;margin:0;font:650 17px/1.35 var(--disp);letter-spacing:-.01em;color:var(--ink)}
 .myth em{font-style:normal;flex:none;font:700 11px/1 var(--text);letter-spacing:.04em;color:var(--warn);background:var(--warn-bg);padding:5px 7px;border-radius:999px}
-.myth s{text-decoration-color:rgba(141,46,40,.45);text-decoration-thickness:1.5px;color:var(--muted)}
+.myth p{margin:6px 0 0;color:var(--ink-2);line-height:1.5}
 
 
 .fold{background:var(--card);border-radius:22.4px;box-shadow:var(--shadow);border:1px solid rgba(16,40,24,.05)}
@@ -316,12 +321,13 @@ footer{padding:8px 0 20px;color:var(--muted);font-size:14px}
 .ft .wrap{display:grid;gap:22px}
 .ft .logo,.ft a{color:#fff}
 .ft .mark .hot{fill:var(--lime)}
+.ft footer{color:rgba(255,255,255,.82)}
 .ft p{max-width:36ch}
 .ft h3{color:#fff;font-size:14px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px}
 .ft ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
 .ft a{text-decoration:none}
 .ft a:hover{color:var(--lime)}
-.ft .legal{color:rgba(255,255,255,.55);font-size:13px}
+.ft .legal{color:rgba(255,255,255,.72);font-size:13px}
 
 .mbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:54px 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,251,243,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 -1px 0 rgba(16,40,24,.08);transition:opacity .42s cubic-bezier(.22,1,.36,1),visibility .42s}
 .mbar a{display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;border-radius:16px;font:650 16px/1 var(--text);height:52px}
@@ -458,24 +464,27 @@ footer{padding:8px 0 20px;color:var(--muted);font-size:14px}
 <section class="slider" aria-roledescription="карусель" aria-label="Фото центру">
   <div class="slides">
     <div class="slide slide-ig1 is-on">
-      <img class="slide-fill" src="assets/img/hero-ig1.webp" alt="" width="1440" height="1484" aria-hidden="true">
+      <img class="slide-fill" src="assets/img/hero-ig1-fill.webp" alt="" width="1440" height="1484" aria-hidden="true">
       <picture>
+        <source media="(max-width:768px)" srcset="assets/img/hero-ig1-m.webp" type="image/webp">
         <source srcset="assets/img/hero-ig1.webp" type="image/webp">
         <img src="assets/img/hero-ig1.jpg" alt="Лікар Хребет Центру" width="1440" height="1484" fetchpriority="high">
       </picture>
     </div>
     <div class="slide slide-ig3">
-      <img class="slide-fill" src="assets/img/hero-ig3.webp" alt="" width="1440" height="1897" aria-hidden="true">
+      <img class="slide-fill" src="assets/img/hero-ig3-fill.webp" alt="" width="1440" height="1897" aria-hidden="true">
       <picture>
+        <source media="(max-width:768px)" srcset="assets/img/hero-ig3-m.webp" type="image/webp">
         <source srcset="assets/img/hero-ig3.webp" type="image/webp">
-        <img src="assets/img/hero-ig3.jpg" alt="Терапевт займається з дівчинкою в Хребет Центрі" width="1440" height="1897">
+        <img src="assets/img/hero-ig3.jpg" alt="Терапевт займається з дівчинкою в Хребет Центрі" width="1440" height="1897" loading="lazy" fetchpriority="low" decoding="async">
       </picture>
     </div>
     <div class="slide slide-ig2">
-      <img class="slide-fill" src="assets/img/hero-ig2.webp" alt="" width="1024" height="1024" aria-hidden="true">
+      <img class="slide-fill" src="assets/img/hero-ig2-fill.webp" alt="" width="1024" height="1024" aria-hidden="true">
       <picture>
+        <source media="(max-width:768px)" srcset="assets/img/hero-ig2-m.webp" type="image/webp">
         <source srcset="assets/img/hero-ig2.webp" type="image/webp">
-        <img src="assets/img/hero-ig2.jpg" alt="Маленький пацієнт біля вивіски Хребет Центр" width="1024" height="1024">
+        <img src="assets/img/hero-ig2.jpg" alt="Маленький пацієнт біля вивіски Хребет Центр" width="1024" height="1024" loading="lazy" fetchpriority="low" decoding="async">
       </picture>
     </div>
   </div>
@@ -502,16 +511,16 @@ footer{padding:8px 0 20px;color:var(--muted);font-size:14px}
         <figure class="big">
           <picture>
             <source srcset="assets/img/session.webp" type="image/webp">
-            <img src="assets/img/session.jpg" alt="Мануальна терапія у центрі" width="1000" height="750">
+            <img src="assets/img/session.jpg" alt="Мануальна терапія у центрі" width="1000" height="750" loading="lazy" decoding="async">
           </picture>
           <a class="shot-cap" href="#manual"><b>Мануальна терапія</b><i aria-hidden="true">→</i></a>
         </figure>
         <figure>
-          <img src="assets/img/massage-tile.webp" alt="Лікувальний масаж у центрі" width="720" height="720">
+          <img src="assets/img/massage-tile.webp" alt="Лікувальний масаж у центрі" width="720" height="720" loading="lazy" decoding="async">
           <a class="shot-cap" href="#massage"><b>Масаж</b><i aria-hidden="true">→</i></a>
         </figure>
         <figure>
-          <img src="assets/img/kinezo-tile.webp" alt="Кінезотерапія у центрі" width="720" height="720">
+          <img src="assets/img/kinezo-tile.webp" alt="Кінезотерапія у центрі" width="720" height="720" loading="lazy" decoding="async">
           <a class="shot-cap" href="#kinezo"><b>Кінезотерапія</b><i aria-hidden="true">→</i></a>
         </figure>
       </div>
@@ -530,7 +539,7 @@ footer{padding:8px 0 20px;color:var(--muted);font-size:14px}
     </div>
     <div class="cards s3">
       <article class="svc reveal" id="manual">
-        <div class="svc-media"><img src="assets/img/manual-service.webp" style="object-position:50% 78%" alt="Мануальна терапія у центрі" width="1200" height="800"></div>
+        <div class="svc-media"><img src="assets/img/manual-service.webp" style="object-position:50% 78%" alt="Мануальна терапія у центрі" width="800" height="534" loading="lazy" decoding="async"></div>
         <div class="body">
           <span class="num">01</span>
           <h3>Мануальна терапія</h3>
@@ -540,7 +549,7 @@ footer{padding:8px 0 20px;color:var(--muted);font-size:14px}
         </div>
       </article>
       <article class="svc reveal" id="kinezo" style="--d:1">
-        <div class="svc-media"><img src="assets/img/kinezo-service.webp" style="object-position:50% 38%" alt="Кінезотерапія у центрі" width="478" height="766"></div>
+        <div class="svc-media"><img src="assets/img/kinezo-service.webp" style="object-position:50% 38%" alt="Кінезотерапія у центрі" width="478" height="766" loading="lazy" decoding="async"></div>
         <div class="body">
           <span class="num">02</span>
           <h3>Кінезотерапія</h3>
@@ -550,7 +559,7 @@ footer{padding:8px 0 20px;color:var(--muted);font-size:14px}
         </div>
       </article>
       <article class="svc reveal" id="massage" style="--d:2">
-        <div class="svc-media"><img src="assets/img/massage-service.webp" style="object-position:50% 70%" alt="Масаж у центрі" width="478" height="797"></div>
+        <div class="svc-media"><img src="assets/img/massage-service.webp" style="object-position:50% 70%" alt="Масаж у центрі" width="478" height="797" loading="lazy" decoding="async"></div>
         <div class="body">
           <span class="num">03</span>
           <h3>Лікувальний масаж</h3>
@@ -560,7 +569,7 @@ footer{padding:8px 0 20px;color:var(--muted);font-size:14px}
         </div>
       </article>
       <article class="svc reveal" id="vacuum">
-        <div class="svc-media"><img src="assets/img/vacuum-service.webp" style="object-position:50% 50%" alt="Вакуумний масаж у центрі" width="1200" height="600"></div>
+        <div class="svc-media"><img src="assets/img/vacuum-service.webp" style="object-position:50% 50%" alt="Вакуумний масаж у центрі" width="800" height="400" loading="lazy" decoding="async"></div>
         <div class="body">
           <span class="num">04</span>
           <h3>Вакуумно-роликовий масаж</h3>
@@ -570,7 +579,7 @@ footer{padding:8px 0 20px;color:var(--muted);font-size:14px}
         </div>
       </article>
       <article class="svc reveal" id="hirudo" style="--d:1">
-        <div class="svc-media"><img src="assets/img/hirudo-service.webp" style="object-position:50% 61%" alt="Гірудотерапія у центрі" width="825" height="586"></div>
+        <div class="svc-media"><img src="assets/img/hirudo-service.webp" style="object-position:50% 61%" alt="Гірудотерапія у центрі" width="825" height="586" loading="lazy" decoding="async"></div>
         <div class="body">
           <span class="num">05</span>
           <h3>Гірудотерапія</h3>
@@ -580,7 +589,7 @@ footer{padding:8px 0 20px;color:var(--muted);font-size:14px}
         </div>
       </article>
       <article class="svc reveal" style="--d:2">
-        <div class="svc-media"><img class="illustration" src="assets/img/lfk-3d.webp" alt="Вправа на рівновагу на фітболі" width="1680" height="480"></div>
+        <div class="svc-media"><img class="illustration" src="assets/img/lfk-3d.webp" alt="Вправа на рівновагу на фітболі" width="1680" height="480" loading="lazy" decoding="async"></div>
         <div class="body">
           <span class="num">06</span>
           <h3>Фізична терапія і ЛФК</h3>
@@ -590,7 +599,7 @@ footer{padding:8px 0 20px;color:var(--muted);font-size:14px}
         </div>
       </article>
       <article class="svc reveal">
-        <div class="svc-media"><img class="illustration" src="assets/img/posture-3d.webp" alt="3D-ілюстрація хребта та постави" width="1680" height="480"></div>
+        <div class="svc-media"><img class="illustration" src="assets/img/posture-3d.webp" alt="3D-ілюстрація хребта та постави" width="1680" height="480" loading="lazy" decoding="async"></div>
         <div class="body">
           <span class="num">07</span>
           <h3>Корекція постави і сколіозу</h3>
@@ -634,7 +643,7 @@ footer{padding:8px 0 20px;color:var(--muted);font-size:14px}
       <figure class="t-photo reveal">
         <picture>
           <source srcset="assets/img/session.webp" type="image/webp">
-          <img src="assets/img/session.jpg" alt="Сеанс мануальної терапії в Хребет Центрі" width="1000" height="750">
+          <img src="assets/img/session.jpg" alt="Сеанс мануальної терапії в Хребет Центрі" width="1000" height="750" loading="lazy" decoding="async">
         </picture>
         <figcaption><b>Сеанс у центрі</b><span>Мануальна терапія</span></figcaption>
       </figure>
@@ -651,9 +660,9 @@ footer{padding:8px 0 20px;color:var(--muted);font-size:14px}
         <div class="principle"><b>Принцип лікаря</b><p>Хворобу легше попередити, ніж лікувати. Тіло — як будинок: таз — його фундамент, а хребет — стіни.</p></div>
       </article>
       <div class="roles">
-        <article class="role reveal"><span class="role-photo"><img src="assets/img/massage.webp" alt="" width="72" height="72"></span><div><b>Масажисти</b><span>Класичний масаж і масаж при сколіозі</span></div></article>
-        <article class="role reveal" style="--d:1"><span class="role-photo"><img src="assets/img/kinezo.webp" alt="" width="72" height="72"></span><div><b>Фізичні терапевти</b><span>Індивідуальна програма і ЛФК</span></div></article>
-        <article class="role reveal" style="--d:2"><span class="role-photo"><img src="assets/img/movshuk.webp" alt="Ірина Мовшук" width="72" height="72" style="transform:none"></span><div><b>Ірина Мовшук</b><span>Фахівець з гірудотерапії центру</span></div></article>
+        <article class="role reveal"><span class="role-photo"><img src="assets/img/massage.webp" alt="" width="72" height="72" loading="lazy" decoding="async"></span><div><b>Масажисти</b><span>Класичний масаж і масаж при сколіозі</span></div></article>
+        <article class="role reveal" style="--d:1"><span class="role-photo"><img src="assets/img/kinezo.webp" alt="" width="72" height="72" loading="lazy" decoding="async"></span><div><b>Фізичні терапевти</b><span>Індивідуальна програма і ЛФК</span></div></article>
+        <article class="role reveal" style="--d:2"><span class="role-photo"><img src="assets/img/movshuk.webp" alt="Ірина Мовшук" width="72" height="72" style="transform:none" loading="lazy" decoding="async"></span><div><b>Ірина Мовшук</b><span>Фахівець з гірудотерапії центру</span></div></article>
       </div>
     </div>
   </div>
@@ -723,11 +732,11 @@ footer{padding:8px 0 20px;color:var(--muted);font-size:14px}
                 <figcaption>Медичні п'явки з біофабрики. Кожну використовують один раз.</figcaption>
               </figure>
               <div class="myths">
-                <div class="acc myth"><h3 class="acc-h"><button class="acc-btn" type="button" aria-expanded="false" aria-controls="myth-1"><span class="m"><em>Міф</em><s>П'явки заносять інфекцію</s></span><span class="plus sm" aria-hidden="true"></span></button></h3><div class="acc-panel" id="myth-1"><div class="acc-inner" inert><p>Медичних п'явок вирощують на біофабриках під контролем, тому вони безпечні.</p></div></div></div>
-                <div class="acc myth"><h3 class="acc-h"><button class="acc-btn" type="button" aria-expanded="false" aria-controls="myth-2"><span class="m"><em>Міф</em><s>Одну п'явку ставлять різним людям</s></span><span class="plus sm" aria-hidden="true"></span></button></h3><div class="acc-panel" id="myth-2"><div class="acc-inner" inert><p>Ні. Це одноразовий інструмент: після процедури п'явку знищують у спеціальному розчині.</p></div></div></div>
-                <div class="acc myth"><h3 class="acc-h"><button class="acc-btn" type="button" aria-expanded="false" aria-controls="myth-3"><span class="m"><em>Міф</em><s>Це дуже боляче</s></span><span class="plus sm" aria-hidden="true"></span></button></h3><div class="acc-panel" id="myth-3"><div class="acc-inner" inert><p>Зазвичай відчувається лише місцевий свербіж.</p></div></div></div>
-                <div class="acc myth"><h3 class="acc-h"><button class="acc-btn" type="button" aria-expanded="false" aria-controls="myth-4"><span class="m"><em>Міф</em><s>П'явка вип'є багато крові</s></span><span class="plus sm" aria-hidden="true"></span></button></h3><div class="acc-panel" id="myth-4"><div class="acc-inner" inert><p>За процедуру — в середньому 5–15 мл. Для організму це небагато.</p></div></div></div>
-                <div class="acc myth"><h3 class="acc-h"><button class="acc-btn" type="button" aria-expanded="false" aria-controls="myth-5"><span class="m"><em>Міф</em><s>П'явки нічого не лікують</s></span><span class="plus sm" aria-hidden="true"></span></button></h3><div class="acc-panel" id="myth-5"><div class="acc-inner" inert><p>Їх застосовують при варикозі, артриті, для розсмоктування тромбів, при псоріазі та деяких гінекологічних захворюваннях.</p></div></div></div>
+                <div class="acc myth"><h3 class="m"><em>Міф</em><span>П'явки заносять інфекцію</span></h3><p>Медичних п'явок вирощують на біофабриках під контролем, тому вони безпечні.</p></div>
+                <div class="acc myth"><h3 class="m"><em>Міф</em><span>Одну п'явку ставлять різним людям</span></h3><p>Ні. Це одноразовий інструмент: після процедури п'явку знищують у спеціальному розчині.</p></div>
+                <div class="acc myth"><h3 class="m"><em>Міф</em><span>Це дуже боляче</span></h3><p>Зазвичай відчувається лише місцевий свербіж.</p></div>
+                <div class="acc myth"><h3 class="m"><em>Міф</em><span>П'явка вип'є багато крові</span></h3><p>За процедуру — в середньому 5–15 мл. Для організму це небагато.</p></div>
+                <div class="acc myth"><h3 class="m"><em>Міф</em><span>П'явки нічого не лікують</span></h3><p>Їх застосовують при варикозі, артриті, для розсмоктування тромбів, при псоріазі та деяких гінекологічних захворюваннях.</p></div>
               </div>
             </div>
           </div>
@@ -774,19 +783,19 @@ footer{padding:8px 0 20px;color:var(--muted);font-size:14px}
       <div class="fold-panel" id="vidguky-panel">
         <div class="fold-inner" inert>
           <div class="fold-body">
-            <p class="fold-lead">Опубліковані відгуки пацієнтів. Оцінка в усіх — 5 із 5. Імена автори не залишили, тож ми їх не вигадуємо.</p>
+            <p class="fold-lead">Відгуки пацієнтів із Google Карт. Оцінка в усіх — 5 із 5.</p>
             <div class="quotes">
               <article class="quote feat">
                 <div class="stars" aria-label="5 із 5">★★★★★</div>
                 <q class="can-expand" id="rev-1">Проходжу профілактику (мануальна терапія та реабілітація) в Івана Михайловича з 2008 року! Результатом задоволений. Рекомендую</q>
                 <button class="read-more" type="button" aria-expanded="false" aria-controls="rev-1">Читати повністю</button>
-                <p class="who">Пацієнт · 21 жовтня 2025</p>
+                <p class="who"><a href="https://www.google.com/maps/contrib/113146964304551453636/reviews?hl=uk" target="_blank" rel="noopener nofollow">Таємний Санта</a> · 21 жовтня 2025</p>
               </article>
               <article class="quote">
                 <div class="stars" aria-label="5 із 5">★★★★★</div>
                 <q class="can-expand" id="rev-2">Ще 6 років назад травмував спину. Приїхав сюди на реабілітацію, бо порадив товариш із подібною проблемою. Тепер тільки тут, бо реабілітація справді на високому рівні. Рекомендую</q>
                 <button class="read-more" type="button" aria-expanded="false" aria-controls="rev-2">Читати повністю</button>
-                <p class="who">Пацієнт · 20 лютого 2026</p>
+                <p class="who"><a href="https://www.google.com/maps/contrib/109464853690997459761/reviews?hl=uk" target="_blank" rel="noopener nofollow">Волинський Спорт</a> · 20 лютого 2026</p>
               </article>
             </div>
             <div class="more-quotes" id="quotes-more">
@@ -796,12 +805,12 @@ footer{padding:8px 0 20px;color:var(--muted);font-size:14px}
                     <div class="stars" aria-label="5 із 5">★★★★★</div>
                     <q class="can-expand" id="rev-3">Дуже вдячна за допомогу. У персоналу професійний підхід та уважність до деталей. Дуже комфортна атмосфера.</q>
                     <button class="read-more" type="button" aria-expanded="false" aria-controls="rev-3">Читати повністю</button>
-                    <p class="who">Пацієнтка · 20 лютого 2026</p>
+                    <p class="who"><a href="https://www.google.com/maps/contrib/103621845587610513077/reviews?hl=uk" target="_blank" rel="noopener nofollow">Alina Tumcheniyk</a> · 20 лютого 2026</p>
                   </article>
                   <article class="quote">
                     <div class="stars" aria-label="5 із 5">★★★★★</div>
                     <q>Хороший масаж, адекватні ціни, рекомендую!</q>
-                    <p class="who">Пацієнт · 20 серпня 2025</p>
+                    <p class="who"><a href="https://www.google.com/maps/contrib/109882579172083841714/reviews?hl=uk" target="_blank" rel="noopener nofollow">Оксана Демянчук</a> · 20 серпня 2025</p>
                   </article>
                 </div>
               </div>
