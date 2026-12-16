@@ -298,6 +298,7 @@ p{margin:0}
 .fold-panel.is-open,.acc-panel.is-open,.more-quotes.is-open{grid-template-rows:1fr}
 .fold-inner,.acc-inner{overflow:hidden;min-height:0}
 .fold-body{padding:0 17.6px 17.6px}
+.fold .box,.fold .tip{background:var(--soft);box-shadow:none;border-color:transparent}
 .fold-lead{color:var(--muted);max-width:62ch;margin-bottom:14px}
 .acc{border-top:1px solid var(--line)}
 .acc:first-child{border-top:0}
@@ -405,6 +406,7 @@ footer{padding:8px 0 20px;color:var(--muted);font-size:14px}
   .wrap{width:min(1520px,calc(100% - 80px))}
   .cards,.mosaic,.steps,.tips,.warn-grid,.roles,.quotes,.videos{gap:36px}
   .team{gap:40px}
+  .fold .tips{gap:14px}
   .gt-top{grid-template-columns:1fr 1.1fr;gap:34px}
   .gt-nums,.gt-cols{grid-template-columns:1fr 1fr 1fr}
   .t-photo{min-height:340px}
@@ -714,12 +716,19 @@ footer{padding:8px 0 20px;color:var(--muted);font-size:14px}
 
 <section class="sec" id="protypokazannya">
   <div class="wrap">
-    <div class="sec-head reveal">
-      <h2>Протипоказання</h2>
-      <p>Мануальна терапія підходить не всім. Остаточне рішення лікар ухвалює на консультації.</p>
-    </div>
+    <div class="fold reveal">
+      <h2 class="fold-h">
+        <button class="fold-toggle" type="button" aria-expanded="false" aria-controls="protypokazannya-panel">
+          <span class="fold-label"><span class="fold-title">Протипоказання</span></span>
+          <span class="plus" aria-hidden="true"></span>
+        </button>
+      </h2>
+      <div class="fold-panel" id="protypokazannya-panel">
+        <div class="fold-inner" inert>
+          <div class="fold-body">
+            <p class="fold-lead">Мануальна терапія підходить не всім. Остаточне рішення лікар ухвалює на консультації.</p>
     <div class="warn-grid">
-      <article class="box reveal">
+      <article class="box">
         <h3>Коли мануальна терапія протипоказана</h3>
         <p class="lead">8 станів, про які варто знати</p>
         <ul>
@@ -735,22 +744,37 @@ footer{padding:8px 0 20px;color:var(--muted);font-size:14px}
         <p class="foot">Скажіть лікарю про свої діагнози й ліки ще до сеансу.</p>
       </article>
     </div>
+          </div>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
 <section class="sec" id="porady">
   <div class="wrap">
-    <div class="sec-head reveal">
-      <h2>Що можна зробити вже сьогодні</h2>
-      <p>До візиту і між сеансами.</p>
-    </div>
+    <div class="fold reveal">
+      <h2 class="fold-h">
+        <button class="fold-toggle" type="button" aria-expanded="false" aria-controls="porady-panel">
+          <span class="fold-label"><span class="fold-title">Що можна зробити вже сьогодні</span></span>
+          <span class="plus" aria-hidden="true"></span>
+        </button>
+      </h2>
+      <div class="fold-panel" id="porady-panel">
+        <div class="fold-inner" inert>
+          <div class="fold-body">
+            <p class="fold-lead">До візиту і між сеансами.</p>
     <div class="tips">
-      <article class="tip reveal"><h3>Ішіас</h3><p>Спіть на твердому матраці на спині або на боці з подушкою між колінами. Не піднімайте важкого і не сидіть довго.</p></article>
-      <article class="tip reveal" style="--d:1"><h3>Сколіоз у дитини</h3><p>Поставте дитину рівно і подивіться на плечі, ключиці й таз. Якщо вони на різній висоті, покажіть дитину ортопеду.</p></article>
-      <article class="tip reveal" style="--d:2"><h3>Люмбаго</h3><p>Тримайте помірну активність і робіть вправи на розтягнення. При гострому болю звертайтеся одразу, щоб він не став хронічним.</p></article>
-      <article class="tip reveal"><h3>Суглоби</h3><p>Скутість пальців уранці, набряки й теплі суглоби — привід перевіритися: так може починатися артрит.</p></article>
-      <article class="tip reveal" style="--d:1"><h3>Міжреберна невралгія</h3><p>Напад часто з'являється після довгого сидіння в незручній позі. Робіть перерви і змінюйте положення.</p></article>
-      <article class="tip reveal" style="--d:2"><h3>ВСД</h3><p>Перед лікуванням варто обстежитися в кардіолога, невролога, ендокринолога і гастроентеролога, щоб виключити інші причини.</p></article>
+      <article class="tip"><h3>Ішіас</h3><p>Спіть на твердому матраці на спині або на боці з подушкою між колінами. Не піднімайте важкого і не сидіть довго.</p></article>
+      <article class="tip"><h3>Сколіоз у дитини</h3><p>Поставте дитину рівно і подивіться на плечі, ключиці й таз. Якщо вони на різній висоті, покажіть дитину ортопеду.</p></article>
+      <article class="tip"><h3>Люмбаго</h3><p>Тримайте помірну активність і робіть вправи на розтягнення. При гострому болю звертайтеся одразу, щоб він не став хронічним.</p></article>
+      <article class="tip"><h3>Суглоби</h3><p>Скутість пальців уранці, набряки й теплі суглоби — привід перевіритися: так може починатися артрит.</p></article>
+      <article class="tip"><h3>Міжреберна невралгія</h3><p>Напад часто з'являється після довгого сидіння в незручній позі. Робіть перерви і змінюйте положення.</p></article>
+      <article class="tip"><h3>ВСД</h3><p>Перед лікуванням варто обстежитися в кардіолога, невролога, ендокринолога і гастроентеролога, щоб виключити інші причини.</p></article>
+    </div>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -1103,10 +1127,10 @@ footer{padding:8px 0 20px;color:var(--muted);font-size:14px}
     if(btn&&btn.getAttribute('aria-expanded')!=='true')btn.click();
   }
   document.addEventListener('click',function(e){
-    var a=e.target.closest('a[href="#vidguky"], a[href="#pytannya"]');
+    var a=e.target.closest('a[href="#protypokazannya"], a[href="#porady"], a[href="#pyavky"], a[href="#vidguky"], a[href="#pytannya"]');
     if(a)openFold(a.getAttribute('href').slice(1));
   });
-  if(location.hash==='#vidguky'||location.hash==='#pytannya')openFold(location.hash.slice(1));
+  if(['protypokazannya', 'porady', 'pyavky', 'vidguky', 'pytannya'].indexOf(location.hash.slice(1))>-1)openFold(location.hash.slice(1));
 })();
 </script>
 </body>
