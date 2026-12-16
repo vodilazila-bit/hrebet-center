@@ -22,7 +22,7 @@ try{if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)document.d
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" as="image" type="image/webp" href="assets/img/hero-ig1-m.webp" media="(max-width:768px)" fetchpriority="high">
-<link rel="preload" as="image" type="image/webp" href="assets/img/hero-ig1.webp" media="(min-width:769px)" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" href="assets/img/hero-ig1-wide.webp" media="(min-width:769px)" fetchpriority="high">
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/wix-madefor-text-cyrillic-wght-normal.woff2" crossorigin>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalBusiness", "@id": "https://hrebet-center.com/#center", "name": "Хребет Центр", "legalName": "Реабілітаційно-оздоровчий комплекс «Хребет Центр»", "url": "https://hrebet-center.com/", "image": "https://hrebet-center.com/assets/og.jpg", "telephone": "+380682144928", "address": {"@type": "PostalAddress", "streetAddress": "вул. Захисників України, 35", "addressLocality": "Луцьк", "addressRegion": "Волинська область", "addressCountry": "UA"}, "hasMap": "https://maps.app.goo.gl/ERnvrbqCnPSLP1tT8", "sameAs": ["https://www.instagram.com/khrebet_center_lutsk/", "https://www.facebook.com/ivan.sergijcuk.484736/"], "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Мануальна терапія"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Кінезотерапія"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Лікувальний масаж"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Вакуумно-роликовий масаж"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Гірудотерапія"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Фізична терапія і ЛФК"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Корекція постави і сколіозу"}}]}</script>
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -130,7 +130,6 @@ p{margin:0}
 .slide-ig3 img{object-position:center 22%}
 .slide-ig1 img{object-position:center 26%}
 .slide-ig2 img{object-position:center 46%}
-.slide-fill{display:none}
 .slider-veil{position:absolute;inset:0;z-index:2;background:linear-gradient(180deg,rgba(6,14,20,.12) 0%,rgba(6,14,20,0) 42%,rgba(6,14,20,.55) 74%,rgba(6,14,20,.9) 100%);pointer-events:none}
 .slider-copy{position:relative;z-index:3;text-align:center;padding:0 68px 28px;width:min(860px,100%)}
 .slider .kicker{margin:0 0 8px;font:700 13px/1.2 var(--text);letter-spacing:.18em;text-transform:uppercase;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.6),0 2px 18px rgba(0,0,0,.55)}
@@ -403,12 +402,13 @@ footer{padding:8px 0 20px;color:var(--muted);font-size:14px}
 @media (min-width:769px){
   .slider{min-height:clamp(560px,78vh,720px)}
   .slide{overflow:hidden}
-  .slider{--shot:min(52vw,820px);--gut:max(88px,calc((100vw - 1240px)/2))}
-  .slide .slide-fill{display:block;position:absolute;inset:-40px;width:calc(100% + 80px);height:calc(100% + 80px);max-width:none;object-fit:cover;filter:blur(26px) brightness(.55) saturate(.9)}
-  .slide picture{position:absolute;inset:0 var(--gut) 0 auto;width:var(--shot);z-index:1;display:block}
-  .slide picture img{width:100%;height:100%;object-fit:contain;object-position:right center;animation:none!important;transform:none!important}
-  .slider-veil{background:linear-gradient(90deg,rgba(6,14,20,.5) 0%,rgba(6,14,20,.25) 36%,rgba(6,14,20,0) 52%)}
-  .slider-copy{justify-self:start;align-self:center;text-align:left;width:calc(100vw - var(--shot) - var(--gut));max-width:none;padding:0 24px 0 var(--gut)}
+  .slider{--gut:max(88px,calc((100vw - 1240px)/2))}
+  .slide picture{position:absolute;inset:0;z-index:1;display:block}
+  .slide picture img{width:100%;height:100%;object-fit:cover;object-position:74% 30%;animation:none!important;transform:none!important}
+  .slide-ig3 picture img{object-position:80% 62%}
+  .slide-ig2 picture img{object-position:76% 45%}
+  .slider-veil{background:linear-gradient(90deg,rgba(10,22,18,.78) 0%,rgba(10,22,18,.6) 28%,rgba(10,22,18,.22) 48%,rgba(10,22,18,0) 60%)}
+  .slider-copy{justify-self:start;align-self:center;text-align:left;width:min(100%,calc(var(--gut) + 50vw));max-width:none;padding:0 24px 0 var(--gut)}
   .slider .kicker{margin-bottom:14px}
   .slider .lead{margin:0;font-size:clamp(26px,3vw,46px);line-height:1.18;letter-spacing:-.02em;max-width:14em;text-wrap:wrap}
   .slider .btn{margin-top:26px;min-height:52px;padding:12px 28px;font-size:16px}
@@ -466,26 +466,23 @@ footer{padding:8px 0 20px;color:var(--muted);font-size:14px}
 <section class="slider" aria-roledescription="карусель" aria-label="Фото центру">
   <div class="slides">
     <div class="slide slide-ig1 is-on">
-      <img class="slide-fill" src="assets/img/hero-ig1-fill.webp" alt="" width="1440" height="1484" aria-hidden="true">
       <picture>
         <source media="(max-width:768px)" srcset="assets/img/hero-ig1-m.webp" type="image/webp">
-        <source srcset="assets/img/hero-ig1.webp" type="image/webp">
+        <source srcset="assets/img/hero-ig1-wide.webp" type="image/webp">
         <img src="assets/img/hero-ig1.jpg" alt="Лікар Хребет Центру" width="1440" height="1484" fetchpriority="high">
       </picture>
     </div>
     <div class="slide slide-ig3">
-      <img class="slide-fill" src="assets/img/hero-ig3-fill.webp" alt="" width="1440" height="1897" aria-hidden="true">
       <picture>
         <source media="(max-width:768px)" srcset="assets/img/hero-ig3-m.webp" type="image/webp">
-        <source srcset="assets/img/hero-ig3.webp" type="image/webp">
+        <source srcset="assets/img/hero-ig3-wide.webp" type="image/webp">
         <img src="assets/img/hero-ig3.jpg" alt="Терапевт займається з дівчинкою в Хребет Центрі" width="1440" height="1897" loading="lazy" fetchpriority="low" decoding="async">
       </picture>
     </div>
     <div class="slide slide-ig2">
-      <img class="slide-fill" src="assets/img/hero-ig2-fill.webp" alt="" width="1024" height="1024" aria-hidden="true">
       <picture>
         <source media="(max-width:768px)" srcset="assets/img/hero-ig2-m.webp" type="image/webp">
-        <source srcset="assets/img/hero-ig2.webp" type="image/webp">
+        <source srcset="assets/img/hero-ig2-wide.webp" type="image/webp">
         <img src="assets/img/hero-ig2.jpg" alt="Маленький пацієнт біля вивіски Хребет Центр" width="1024" height="1024" loading="lazy" fetchpriority="low" decoding="async">
       </picture>
     </div>
@@ -493,7 +490,7 @@ footer{padding:8px 0 20px;color:var(--muted);font-size:14px}
   <div class="slider-veil" aria-hidden="true"></div>
   <div class="slider-copy">
     <p class="kicker">Реабілітаційний центр · Луцьк</p>
-    <h1 class="lead">Мануальна терапія, масаж і гірудотерапія</h1>
+    <h1 class="lead">Мануальна терапія, масаж і&nbsp;гірудотерапія</h1>
     <a class="btn btn-accent" href="#zapys">Записатися</a>
   </div>
   <button class="s-arrow prev" type="button" aria-label="Попередній слайд"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M14.5 6.5L9 12l5.5 5.5"/></svg></button>
