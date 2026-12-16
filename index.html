@@ -243,6 +243,31 @@ p{margin:0}
 .tip h3{font-size:18px;margin-bottom:6px}
 .tip p{color:var(--ink-2);font-size:15px}
 
+.gt{display:grid;gap:18px}
+.gt-top{display:grid;gap:18px}
+.gt-cover{width:100%;height:100%;min-height:220px;max-height:380px;object-fit:cover;object-position:50% 60%;border-radius:24px}
+.gt h3,.gt-h{margin:0;font:650 clamp(22px,2.2vw,30px)/1.18 var(--disp);letter-spacing:-.025em}
+.gt-h{margin:34px 0 8px}
+.gt-intro{display:flex;flex-direction:column;justify-content:center;gap:14px}
+.gt-intro>p{color:var(--ink-2);line-height:1.6}
+.gt-by{display:flex;gap:12px;align-items:center;padding-top:14px;border-top:1px solid var(--line)}
+.gt-by img{width:56px;height:56px;border-radius:50%;object-fit:cover;flex:none}
+.gt-by b{display:block;font:650 15.5px/1.35 var(--disp)}
+.gt-by span{font-size:13.5px;color:var(--muted)}
+.gt-nums{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.gt-nums li{background:var(--lime);border-radius:20px;padding:16px 18px}
+.gt-nums b{display:block;font:650 24px/1.15 var(--disp);letter-spacing:-.03em;white-space:nowrap}
+.gt-nums span{font-size:14.5px;color:var(--ink-2)}
+.gt-cols{display:grid;gap:12px}
+.gt-cols section{background:var(--soft);border-radius:20px;padding:18px}
+.gt-cols .gt-warn{background:var(--warn-bg)}
+.gt-cols h4{margin:0 0 10px;font:650 18px/1.25 var(--disp);letter-spacing:-.015em}
+.gt-warn h4{color:var(--warn)}
+.gt-cols ul{margin:0;padding-left:18px;display:grid;gap:7px;font-size:15px;line-height:1.45}
+.gt-cols li::marker{color:var(--accent)}
+.gt-warn li::marker{color:var(--warn)}
+.gt-warn p{margin-top:12px;font-size:14.5px;font-weight:650;line-height:1.4}
+.gt-note{color:var(--ink-2);font-size:15px;line-height:1.55}
 .myth-layout{display:grid;gap:14px}
 .myth-photo{margin:0;border-radius:28px;overflow:hidden;background:#e7eee4;min-height:180px}
 .myth-photo img{display:block;width:100%;height:auto}
@@ -380,6 +405,8 @@ footer{padding:8px 0 20px;color:var(--muted);font-size:14px}
   .wrap{width:min(1520px,calc(100% - 80px))}
   .cards,.mosaic,.steps,.tips,.warn-grid,.roles,.quotes,.videos{gap:36px}
   .team{gap:40px}
+  .gt-top{grid-template-columns:1fr 1.1fr;gap:34px}
+  .gt-nums,.gt-cols{grid-template-columns:1fr 1fr 1fr}
   .t-photo{min-height:340px}
   .burger,.mnav,.mnav-back,.mbar{display:none!important}
   footer{padding-bottom:28px}
@@ -461,7 +488,7 @@ footer{padding:8px 0 20px;color:var(--muted);font-size:14px}
   <a href="#likar">Лікар</a>
   <a href="#protypokazannya">Протипоказання</a>
   <a href="#porady">Поради</a>
-  <a href="#pyavky">П'явки</a>
+  <a href="#pyavky">Гірудотерапія</a>
   <a href="#vidguky">Відгуки</a>
   <a href="#pytannya">Питання</a>
   <a href="#kontakty">Контакти</a>
@@ -735,13 +762,38 @@ footer{padding:8px 0 20px;color:var(--muted);font-size:14px}
     <div class="fold reveal">
       <h2 class="fold-h">
         <button class="fold-toggle" type="button" aria-expanded="false" aria-controls="pyavky-panel">
-          <span class="fold-label"><span class="eyebrow">Гірудотерапія</span><span class="fold-title">Міфи про п'явки</span></span>
+          <span class="fold-label"><span class="fold-title">Гірудотерапія (п'явки)</span></span>
           <span class="plus" aria-hidden="true"></span>
         </button>
       </h2>
       <div class="fold-panel" id="pyavky-panel">
         <div class="fold-inner" inert>
           <div class="fold-body">
+            <article class="gt">
+              <div class="gt-top">
+                <img class="gt-cover" src="assets/img/hirudo-service.webp" alt="Медична п'явка під час сеансу гірудотерапії" width="825" height="586" loading="lazy" decoding="async">
+                <div class="gt-intro">
+                  <h3>Як проходить лікування п'явками</h3>
+                  <p>У роботі використовують лише медичних п'явок, вирощених на біофабриці. Із річки чи озера вони не підходять. У їхній слині є гірудин, речовина, що сповільнює згортання крові. Місце й кількість п'явок визначає фахівець, тому вдома повторювати процедуру не варто.</p>
+                  <div class="gt-by">
+                    <img src="assets/img/movshuk-face.webp" alt="Ірина Мовшук" width="56" height="56" loading="lazy" decoding="async">
+                    <p><b>Ірина Мовшук, фахівець з гірудотерапії</b><span>За матеріалом видання <a href="https://konkurent.ua/publication/139537/u-lutsku-hrebet-suglobi-y-pechinku-ryatuut-pyavkami/" target="_blank" rel="noopener">«Конкурент»</a>, 2024</span></p>
+                  </div>
+                </div>
+              </div>
+              <ul class="gt-nums">
+                <li><b>40 хв – 2 год</b><span>триває один сеанс</span></li>
+                <li><b>1–3 рази</b><span>на тиждень</span></li>
+                <li><b>2–4 тижні</b><span>звичайний курс</span></li>
+              </ul>
+              <div class="gt-cols">
+                <section><h4>Як підготуватися</h4><ul><li>Пийте достатньо води до і після сеансу</li><li>Не вживайте алкоголь протягом курсу</li><li>У день процедури обійдіться без парфумів, спреїв і гелю для душу</li></ul></section>
+                <section><h4>На самому сеансі</h4><ul><li>Фахівець міряє тиск і питає про протипоказання</li><li>П'явок ставлять на потрібну ділянку, родимки обминають</li><li>Відчуття схоже на легке пощипування</li></ul></section>
+                <section class="gt-warn"><h4>Кому не можна</h4><ul><li>Вагітним</li><li>При хворобах крові, онкології, аневризмі серця</li><li>Під час підвищеної температури</li></ul><p>Приймаєте ліки, що розріджують кров? Скажіть про це ще до запису.</p></section>
+              </div>
+              <p class="gt-note"><b>Після сеансу</b> можливі почервоніння, набряк чи слабкість. Якщо піднялася температура, паморочиться голова або кров не зупиняється, одразу зверніться до лікаря.</p>
+            </article>
+            <h3 class="gt-h">Міфи про п'явки</h3>
             <p class="myth-intro">Гірудотерапії часто бояться. Ось що відповідають фахівці центру.</p>
         <div class="myth-layout">
               <figure class="myth-photo">
